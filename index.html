@@ -343,7 +343,7 @@ function setW(k,first){
  WS.querySelectorAll('.wn').forEach((n,i)=>n.classList.toggle('on',i===k));
  document.getElementById('wr').textContent=T[k][1];
  document.getElementById('wt').textContent=(k+1)+'. '+T[k][0];
- document.getElementById('wp').textContent='ข้อที่ '+(k+1)+' จาก 8 · แตะดาวดวงอื่นเพื่อดูข้อต่อไป';
+ document.getElementById('wp').textContent='ข้อที่ '+(k+1)+' จาก 8 ';
  const w=document.getElementById('wd');w.classList.remove('flip');void w.offsetWidth;w.classList.add('flip')}
 WS.querySelectorAll('.wn').forEach(n=>{const k=+n.dataset.k;n.onclick=()=>setW(k);
  n.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();setW(k)}}});
