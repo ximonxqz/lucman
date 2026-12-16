@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>คำสั่งสอนของลุกมานต่อลูก ๆ | อัลกุรอาน ม.6</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Noto+Serif+Thai:wght@500;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06231d;--gold:#d8b66a;--gold2:#f2d99b;--cream:#f5f0df;--muted:#c4cbbd;--mint:#7fd0bd;--lapis:#1c4f78;--dx:40px;
+--star:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%);
+--tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' fill='none' stroke='%23d8b66a' stroke-width='1'%3E%3Crect x='15' y='15' width='60' height='60'/%3E%3Crect x='15' y='15' width='60' height='60' transform='rotate(45 45 45)'/%3E%3Cpath d='M0 0l8 8M90 0l-8 8M0 90l8-8M90 90l-8-8' /%3E%3C/svg%3E")}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--cream);font-family:'Kanit',sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0,#d8b66a22,transparent 55%),radial-gradient(ellipse at 100% 100%,#1c4f7866,transparent 50%)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background:var(--tile);-webkit-mask-image:radial-gradient(ellipse at center,transparent 28%,#000 95%);mask-image:radial-gradient(ellipse at center,transparent 28%,#000 95%)}
+.bd{position:fixed;inset:14px;border:1px solid #d8b66a59;pointer-events:none;z-index:1}
+.bd:before{content:"";position:absolute;inset:6px;border:1px solid #d8b66a26}
+.bd i{position:absolute;width:22px;height:22px;background:var(--gold);clip-path:var(--star)}
+.bd i:nth-child(1){left:-11px;top:-11px}.bd i:nth-child(2){right:-11px;top:-11px}.bd i:nth-child(3){left:-11px;bottom:-11px}.bd i:nth-child(4){right:-11px;bottom:-11px}
+.deck{height:100%;position:relative}
+.slide{display:none;position:absolute;inset:0;padding:7vh 8vw 11vh;align-items:center;justify-content:center;flex-direction:column;overflow-y:auto;animation:enter .5s ease}
+.slide.active{display:flex}
+@keyframes enter{from{opacity:0;transform:translateX(var(--dx))}to{opacity:1;transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.slide.active .card,.slide.active .point{animation:up .5s ease backwards;animation-delay:calc(var(--i)*90ms + 150ms)}
+.frame{width:min(1100px,100%);position:relative;margin:auto}
+.kicker{color:var(--gold);font-size:clamp(13px,1.4vw,18px);margin-bottom:12px}
+.kicker:before{content:"";display:inline-block;width:.8em;height:.8em;margin-right:.6em;background:var(--gold);clip-path:var(--star)}
+h1,h2,h3{font-family:'Noto Serif Thai',serif}
+h1{font-size:clamp(34px,6vw,72px);line-height:1.3;margin:0 0 16px;font-weight:700}
+h2{font-size:clamp(28px,4vw,50px);line-height:1.3;margin:0 0 20px;font-weight:700}
+h3{font-size:clamp(19px,2.1vw,26px);margin:0 0 8px;color:var(--gold2);font-weight:700}
+p,li{font-size:clamp(17px,1.8vw,23px);line-height:1.65;color:var(--muted);margin:0}
+.gold{color:var(--gold)}
+.lead{font-size:clamp(20px,2.3vw,29px);max-width:850px}
+.rule{width:190px;height:14px;margin:6px 0 22px;position:relative;background:linear-gradient(90deg,transparent,var(--gold)) 0 50%/calc(50% - 14px) 1px no-repeat,linear-gradient(270deg,transparent,var(--gold)) 100% 50%/calc(50% - 14px) 1px no-repeat}
+.rule:after{content:"";position:absolute;left:50%;top:0;width:14px;height:14px;margin-left:-7px;background:var(--gold);clip-path:var(--star)}
+.cover,.final{text-align:center}
+.cover .frame,.final .frame{display:flex;flex-direction:column;align-items:center}
+.cover .rule,.final .rule{margin-left:auto;margin-right:auto}
+.rosette{width:clamp(80px,19vh,170px);height:clamp(80px,19vh,170px);margin-bottom:6px}
+.sa{animation:spin 70s linear infinite}.sb{animation:spin 110s linear infinite reverse}
+.sa,.sb{transform-origin:0 0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bis{font-family:'Amiri',serif;font-size:clamp(26px,4vh + 1vw,44px);color:var(--gold2);margin:4px 0 10px}
+.arch{position:absolute;left:50%;top:3vh;bottom:9vh;width:min(88vw,1000px);transform:translateX(-50%);pointer-events:none}
+.subtitle{font-size:clamp(18px,2vw,25px);color:var(--mint)}
+.meta{margin-top:24px;font-size:16px;color:#a9b9ac}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;width:100%}
+.card{position:relative;background:linear-gradient(145deg,#15372d,#0b241d);border:1px solid #d8b66a44;border-radius:28px 4px 28px 4px;padding:22px 26px;min-height:140px}
+.card:after{content:"";position:absolute;right:14px;top:14px;width:16px;height:16px;background:var(--gold);clip-path:var(--star);transition:transform .5s}
+.card.open:after{transform:rotate(180deg) scale(1.2)}
+.card p{font-size:clamp(16px,1.55vw,20px)}
+.num{font-size:14px;color:var(--mint);margin-bottom:8px}
+.vb,.pledge,#rev{font:inherit;font-size:14px;color:var(--gold2);background:none;border:1px solid #d8b66a77;border-radius:99px;padding:5px 16px;width:auto;height:auto;margin-top:12px;cursor:pointer;transition:.2s}
+.vb:hover,.pledge:hover,#rev:hover,.pledge.done{background:var(--gold);color:#10231d}
+.ar-wrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+.ar-wrap>div{overflow:hidden}.card.open .ar-wrap{grid-template-rows:1fr}
+.arabic{font-family:'Amiri',serif;font-size:clamp(23px,2.8vw,34px);line-height:2;color:var(--gold2);text-align:right;direction:rtl}
+.ar-wrap .arabic{border-top:1px dashed #d8b66a55;margin-top:12px;padding-top:6px}
+.big{font-size:clamp(25px,3.4vw,42px);text-align:center;margin:6px 0 18px}
+.callout{border-left:4px solid var(--gold);padding:12px 20px;background:#d8b66a12;border-radius:0 14px 14px 0;margin-top:20px}
+.callout p{color:var(--cream)}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:10px 30px}
+.point{display:flex;gap:15px;align-items:center;padding:10px 0;border-bottom:1px solid #d8b66a26;transition:.25s}
+.point:hover{padding-left:10px;border-color:var(--gold)}
+.dot{flex:0 0 42px;height:42px;background:var(--gold);color:#10231d;clip-path:var(--star);display:grid;place-items:center;font-weight:600}
+.point h3{margin-bottom:2px}.point p{font-size:clamp(16px,1.6vw,21px)}
+.final .arabic{text-align:center;font-size:clamp(26px,3.4vw,40px);margin:0}
+.source{font-size:15px!important;line-height:1.55}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.chip{display:none;align-items:center;gap:10px;border:1px solid var(--gold);border-radius:99px;padding:8px 20px 8px 10px;color:var(--cream);font-size:clamp(16px,1.8vw,21px)}
+.chip b{width:30px;height:30px;background:var(--gold);color:#10231d;clip-path:var(--star);display:grid;place-items:center;font-weight:600;font-size:14px}
+.show .chip{display:flex;animation:up .5s ease both;animation-delay:calc(var(--i)*180ms)}
+#ok{display:none;margin-top:18px;color:var(--gold2)}#ok.on{display:block;animation:up .5s}
+.footer{position:fixed;bottom:26px;left:8vw;right:8vw;display:flex;align-items:center;gap:16px;color:#9eac9f;font-size:13px;z-index:5}
+.dots{flex:1;display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+.dots button{width:12px;height:12px;border:0;border-radius:0;background:#d8b66a55;clip-path:var(--star);padding:0;margin:0;font-size:0}
+.dots button.on{background:var(--gold);transform:scale(1.5)}
+.controls{position:fixed;right:8vw;bottom:52px;display:flex;gap:10px;z-index:6}
+.controls button{font:inherit;color:var(--cream);background:#15372d;border:1px solid #d8b66a77;border-radius:50%;width:44px;height:44px;cursor:pointer;font-size:20px;transition:.2s}
+.controls button:hover{background:var(--gold);color:#10231d}
+button:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.hint{position:fixed;right:8vw;top:28px;color:#87988b;font-size:13px;z-index:5}
+@media(max-width:700px){.slide{padding:8vh 7vw 14vh}.grid,.points{grid-template-columns:1fr}.card{min-height:auto;padding:17px 20px}.footer{left:7vw;right:7vw}.controls{right:7vw;bottom:50px}.hint,#cnt{display:none}.bd{inset:8px}}
+@media(max-height:650px){.slide{padding-top:5vh;padding-bottom:9vh}.card{padding:14px 20px;min-height:0}.card p,.point p{font-size:16px}h2{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#fx{position:fixed;inset:0;pointer-events:none;z-index:2}
+.card{transition:transform .25s ease,box-shadow .3s;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),#f2d99b26,transparent 70%)}
+.card:hover{box-shadow:0 10px 40px #d8b66a22}.card:hover:before{opacity:1}
+.arabic span{display:inline-block}
+.card.open .arabic span{animation:up .5s ease both;animation-delay:calc(var(--w)*80ms)}
+.slide.active .big span{animation:up .6s ease both;animation-delay:calc(var(--w)*70ms + 300ms)}
+.cover h1 .gold{background:linear-gradient(100deg,#d8b66a 20%,#fff3c9 50%,#d8b66a 80%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 5s linear infinite}
+@keyframes sh{to{background-position:-250% 0}}
+@keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+.slide.active .arch{animation:rise 1.8s ease .1s both}
+.rosette{transition:transform .25s ease;cursor:pointer}
+.dot{transition:transform .5s}.point:hover .dot{transform:rotate(45deg) scale(1.1)}
+@media(prefers-reduced-motion:reduce){.arabic span{opacity:1!important}}
+
+.seedbox{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:16px;color:var(--gold2);font-size:clamp(15px,1.6vw,19px)}
+.seed{flex:0 0 20px;width:20px;height:20px;border:0;padding:0;border-radius:50%;cursor:pointer;background:radial-gradient(circle at 35% 35%,#fff3c9,#d8b66a 60%,#8a6a2a);box-shadow:0 0 14px 4px #f2d99b88;animation:pulse 2.4s ease-in-out infinite}
+.seed:hover{transform:scale(1.3)}
+@keyframes pulse{50%{box-shadow:0 0 26px 9px #f2d99bb0}}
+.wheel{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,56px);align-items:center}
+#wsvg{width:min(56vh,440px);height:min(56vh,440px)}
+.wn{cursor:pointer;outline:none}.wn circle{fill:#0b241d;stroke:var(--gold);stroke-width:1.5;transition:.25s}
+.wn text{fill:var(--gold2);font:600 15px Kanit,sans-serif;pointer-events:none}
+.wn:hover circle{fill:#d8b66a40}.wn:focus-visible circle{stroke:var(--mint);stroke-width:3}
+.wn.on circle{fill:var(--gold)}.wn.on text{fill:#10231d}
+.wd h3{font-size:clamp(24px,3.2vw,40px);color:var(--cream);line-height:1.4;margin:6px 0 10px}
+.flip>*{animation:up .45s ease both}
+@media(max-width:700px){.wheel{grid-template-columns:1fr;justify-items:center;text-align:center}#wsvg{width:min(72vw,300px);height:min(72vw,300px)}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="bd" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<main class="deck">
+
+<section class="slide active cover">
+ <svg class="arch" viewBox="0 0 600 800" preserveAspectRatio="none" fill="none" stroke="#d8b66a" aria-hidden="true"><path vector-effect="non-scaling-stroke" stroke-width="1.5" opacity=".6" d="M10 800V340C10 200 240 130 300 6c60 124 290 194 290 334v460"/><path vector-effect="non-scaling-stroke" opacity=".3" d="M28 800V345C28 212 248 148 300 38c52 110 272 174 272 307v455"/></svg>
+ <div class="frame">
+  <svg class="rosette" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+  <div class="bis" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+  <div class="kicker">วิชาอัลกุรอาน · ระดับชั้นมัธยมศึกษาปีที่ 6</div>
+  <h1>คำสั่งสอนของลุกมาน<br><span class="gold">ต่อลูก ๆ</span></h1>
+  <div class="rule"></div>
+  <p class="subtitle">บทเรียนแห่งศรัทธา คุณธรรม และการใช้ชีวิต</p>
+  <p class="meta">ซูเราะฮ์ลุกมาน อายะฮ์ที่ 12–19</p>
+ </div>
+</section>
+
+<section class="slide">
+ <div class="frame">
+  <div class="kicker">01 · บทนำ</div><h2>ลุกมานคือใคร?</h2><div class="rule"></div>
+  <p class="lead">ลุกมานเป็นบุคคลผู้ได้รับฮิกมะฮ์ หรือความรู้และปัญญาจากอัลลอฮ์ เรื่องราวคำสั่งสอนของท่านต่อลูกถูกกล่าวไว้ในซูเราะฮ์ลุกมาน เพื่อเป็นแบบอย่างในการอบรมบุตรและดำเนินชีวิต</p>
+  <div class="callout"><p><b class="gold">ใจความสำคัญ:</b> การสั่งสอนลูกควรเริ่มจากการสร้างศรัทธาที่ถูกต้อง แล้วจึงปลูกฝังความรับผิดชอบ คุณธรรม และมารยาท</p></div>
+ </div>
+</section>
+
+<section class="slide">
+ <div class="frame">
+  <div class="kicker">02 · อายะฮ์ 12–13</div><h2>เริ่มต้นจากศรัทธาและความกตัญญู</h2>
+  <div class="grid">
+   <article class="card"><div class="num">อายะฮ์ 12</div><h3>รู้จักขอบคุณอัลลอฮ์</h3><p>อัลลอฮ์ประทานฮิกมะฮ์แก่ลุกมาน และสอนให้ขอบคุณพระองค์ ผู้ที่ขอบคุณย่อมได้รับประโยชน์แก่ตนเอง</p><button class="vb" aria-expanded="false">ดูอายะฮ์</button><div class="ar-wrap"><div><div class="arabic" lang="ar" dir="rtl">وَلَقَدْ آتَيْنَا لُقْمَانَ الْحِكْمَةَ أَنِ اشْكُرْ لِلَّهِ ۚ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِ ۖ وَمَن كَفَرَ فَإِنَّ اللَّهَ غَنِيٌّ حَمِيدٌ</div></div></div></article>
+   <article class="card"><div class="num">อายะฮ์ 13</div><h3>อย่าตั้งภาคีต่ออัลลอฮ์</h3><p>ลุกมานเตือนลูกด้วยความรักว่า อย่าตั้งภาคีต่ออัลลอฮ์ เพราะเป็นความผิดอันใหญ่หลวง</p><button class="vb" aria-expanded="false">ดูอายะฮ์</button><div class="ar-wrap"><div><div class="arabic" lang="ar" dir="rtl">وَإِذْ قَالَ لُقْمَانُ لِابْنِهِ وَهُوَ يَعِظُهُ يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ</div></div></div></article>
+  </div>
+  <div class="callout"><p><b class="gold">ข้อคิด:</b> รากฐานของชีวิตมุสลิมคือเตาฮีด หรือการศรัทธาและเคารพภักดีต่ออัลลอฮ์เพียงพระองค์เดียว</p></div>
+ </div>
+</section>
+
+<section class="slide">
+ <div class="frame">
+  <div class="kicker">03 · อายะฮ์ 14–15</div><h2>กตัญญูต่อพ่อแม่ พร้อมยึดมั่นในศรัทธา</h2>
+  <div class="grid">
+   <article class="card"><div class="num">อายะฮ์ 14</div><h3>ตอบแทนพระคุณพ่อแม่</h3><p>อัลกุรอานกล่าวถึงความยากลำบากที่แม่ต้องอดทนในการตั้งครรภ์และเลี้ยงดูลูก จึงสอนให้ขอบคุณอัลลอฮ์และพ่อแม่</p></article>
+   <article class="card"><div class="num">อายะฮ์ 15</div><h3>เชื่อฟังอย่างมีหลักการ</h3><p>หากพ่อแม่ชักชวนให้ตั้งภาคี ไม่ให้เชื่อฟังในเรื่องนั้น แต่ยังต้องปฏิบัติต่อท่านทั้งสองด้วยความดีงามในโลกนี้</p></article>
+  </div>
+  <div class="callout"><p><b class="gold">ข้อคิด:</b> แม้มีความเห็นต่างด้านศรัทธา ก็ไม่ใช่เหตุผลให้ละทิ้งความกตัญญูและมารยาทที่ดีต่อพ่อแม่</p></div>
+ </div>
+</section>
+
+<section class="slide">
+ <div class="frame">
+  <div class="kicker">04 · อายะฮ์ 16</div><h2>อัลลอฮ์ทรงรอบรู้ทุกสิ่ง</h2>
+  <div class="arabic big" lang="ar" dir="rtl" style="font-size:clamp(22px,2.8vw,34px)">يَا بُنَيَّ إِنَّهَا إِن تَكُ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ فَتَكُن فِي صَخْرَةٍ أَوْ فِي السَّمَاوَاتِ أَوْ فِي الْأَرْضِ يَأْتِ بِهَا اللَّهُ ۚ إِنَّ اللَّهَ لَطِيفٌ خَبِيرٌ</div>
+  <p class="lead">ลุกมานสอนลูกว่า แม้การกระทำจะเล็กน้อยเพียงเมล็ดผักกาด และซ่อนอยู่ในหิน ในชั้นฟ้า หรือในแผ่นดิน อัลลอฮ์ก็ทรงนำสิ่งนั้นมาให้ปรากฏได้</p>
+  <div class="seedbox"><button class="seed" id="seed" aria-label="แตะเมล็ดผักกาด"></button><span id="seedhint">แตะเมล็ดผักกาดเล็ก ๆ</span>
+   <div class="chips" id="seedchips" style="margin:0"><div class="chip" style="--i:0"><b>✦</b>ในหิน</div><div class="chip" style="--i:1"><b>✦</b>ในชั้นฟ้า</div><div class="chip" style="--i:2"><b>✦</b>ในแผ่นดิน</div></div></div>
+  <div class="callout"><p><b class="gold">ข้อคิด:</b> ไม่มีการกระทำใดเล็กเกินกว่าที่อัลลอฮ์จะทรงรู้ เราจึงควรทำความดีและระมัดระวังการกระทำของตนเสมอ</p></div>
+ </div>
+</section>
+
+<section class="slide">
+ <div class="frame">
+  <div class="kicker">05 · อายะฮ์ 17</div><h2>หน้าที่สำคัญของผู้ศรัทธา</h2>
+  <div class="arabic big" lang="ar" dir="rtl" style="font-size:clamp(21px,2.6vw,32px)">يَا بُنَيَّ أَقِمِ الصَّلَاةَ وَأْمُرْ بِالْمَعْرُوفِ وَانْهَ عَنِ الْمُنكَرِ وَاصْبِرْ عَلَىٰ مَا أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ</div>
+  <div class="points">
+   <div class="point"><span class="dot">1</span><div><h3>ดำรงละหมาด</h3><p>รักษาการละหมาดให้สม่ำเสมอและถูกต้อง</p></div></div>
+   <div class="point"><span class="dot">2</span><div><h3>ใช้ให้ทำความดี</h3><p>ส่งเสริมสิ่งที่ถูกต้องและเป็นประโยชน์</p></div></div>
+   <div class="point"><span class="dot">3</span><div><h3>ห้ามปรามความชั่ว</h3><p>ตักเตือนสิ่งไม่ดีด้วยความเหมาะสมและสุภาพ</p></div></div>
+   <div class="point"><span class="dot">4</span><div><h3>อดทนต่อบททดสอบ</h3><p>มีความหนักแน่นเมื่อพบปัญหาและอุปสรรค</p></div></div>
+  </div>
+  <div class="callout"><p><b class="gold">ข้อคิด:</b> การเป็นคนดีไม่ใช่เพียงทำดีด้วยตนเอง แต่ยังสนับสนุนให้สังคมทำความดีด้วย</p></div>
+ </div>
+</section>
+
+<section class="slide">
+ <div class="frame">
+  <div class="kicker">06 · อายะฮ์ 18–19</div><h2>มารยาทในการอยู่ร่วมกับผู้อื่น</h2>
+  <div class="grid">
+   <article class="card"><div class="num">อายะฮ์ 18</div><h3>ไม่หยิ่งยโส</h3><p>ไม่แสดงท่าทีดูถูกหรือหันหน้าหนีผู้คนด้วยความเย่อหยิ่ง และไม่เดินอย่างทะนงตน</p><button class="vb" aria-expanded="false">ดูอายะฮ์</button><div class="ar-wrap"><div><div class="arabic" lang="ar" dir="rtl">وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِي الْأَرْضِ مَرَحًا ۖ إِنَّ اللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ</div></div></div></article>
+   <article class="card"><div class="num">อายะฮ์ 19</div><h3>วางตัวและพูดจาสุภาพ</h3><p>เดินอย่างพอดี ไม่เร่งรีบหรือโอ้อวด และลดเสียงลง ไม่พูดเสียงดังเกินความจำเป็น</p><button class="vb" aria-expanded="false">ดูอายะฮ์</button><div class="ar-wrap"><div><div class="arabic" lang="ar" dir="rtl">وَاقْصِدْ فِي مَشْيِكَ وَاغْضُضْ مِن صَوْتِكَ ۚ إِنَّ أَنكَرَ الْأَصْوَاتِ لَصَوْتُ الْحَمِيرِ</div></div></div></article>
+  </div>
+  <div class="callout"><p><b class="gold">ข้อคิด:</b> คนที่มีคุณธรรมควรอ่อนน้อมถ่อมตน ให้เกียรติผู้อื่น และรู้จักควบคุมคำพูดของตน</p></div>
+ </div>
+</section>
+
+<section class="slide">
+ <div class="frame">
+  <div class="kicker">07 · สรุปบทเรียน</div><h2>คำสอนทั้ง 8 ประการ</h2>
+  <div class="wheel"><svg id="wsvg" viewBox="-150 -150 300 300" role="group" aria-label="วงล้อคำสอน 8 ประการ"></svg>
+   <div class="wd" id="wd" aria-live="polite"><div class="num" id="wr"></div><h3 id="wt"></h3><p id="wp"></p></div></div>
+ </div>
+</section>
+
+<section class="slide">
+ <div class="frame">
+  <div class="kicker">08 · นำไปใช้ในชีวิตประจำวัน</div><h2>เรานำคำสอนนี้ไปใช้อย่างไร?</h2>
+  <div class="grid">
+   <article class="card"><h3>ที่บ้าน</h3><p>ช่วยเหลือพ่อแม่ พูดจาสุภาพ และแสดงความกตัญญู</p><button class="pledge">ฉันจะทำ</button></article>
+   <article class="card"><h3>ที่โรงเรียน</h3><p>ซื่อสัตย์ รับผิดชอบ ตั้งใจเรียน และไม่ดูถูกเพื่อน</p><button class="pledge">ฉันจะทำ</button></article>
+   <article class="card"><h3>ในสังคม</h3><p>เคารพผู้อื่น ช่วยเหลือกัน และตักเตือนด้วยความหวังดี</p><button class="pledge">ฉันจะทำ</button></article>
+   <article class="card"><h3>ต่อตนเอง</h3><p>รักษาละหมาด อดทน และระลึกว่าอัลลอฮ์ทรงรู้ทุกการกระทำ</p><button class="pledge">ฉันจะทำ</button></article>
+  </div>
+  <p id="ok" aria-live="polite"><span lang="ar" style="font-family:Amiri,serif;font-size:1.3em">مَا شَاءَ ٱللَّٰهُ</span> ขอให้ยืนหยัดทำความดีอย่างสม่ำเสมอ</p>
+ </div>
+</section>
+
+<section class="slide" id="quiz">
+ <div class="frame">
+  <div class="kicker">09 · ทบทวนความเข้าใจ</div>
+  <h2>คำถามท้ายบท</h2>
+  <div class="card" style="padding:28px 30px">
+   <div class="num">คำถาม</div>
+   <h3 style="font-size:clamp(21px,2.8vw,34px);color:var(--cream);line-height:1.6">ตามคำสั่งสอนของลุกมานในซูเราะฮ์ลุกมาน อายะฮ์ที่ 17 ท่านสอนให้ลูกปฏิบัติสิ่งสำคัญ 4 ประการอะไรบ้าง?</h3>
+   <button id="rev" aria-expanded="false">ดูเฉลย</button>
+  </div>
+  <div class="chips" id="chips">
+   <div class="chip" style="--i:0"><b>1</b>ดำรงละหมาด</div>
+   <div class="chip" style="--i:1"><b>2</b>ใช้ให้ทำความดี</div>
+   <div class="chip" style="--i:2"><b>3</b>ห้ามปรามความชั่ว</div>
+   <div class="chip" style="--i:3"><b>4</b>อดทนต่อสิ่งที่ประสบ</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide final">
+ <div class="frame">
+  <svg class="rosette" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+  <div class="kicker">บทสรุป</div>
+  <h2>“เริ่มจากศรัทธา<br>เติบโตด้วยคุณธรรม”</h2>
+  <div class="rule"></div>
+  <p class="lead">คำสั่งสอนของลุกมานเป็นแนวทางในการสร้างคนที่มีศรัทธา กตัญญู รับผิดชอบ อดทน และอยู่ร่วมกับผู้อื่นอย่างงดงาม</p>
+  <div class="arabic" lang="ar" dir="rtl" style="margin-top:22px">جَزَاكُمُ ٱللَّهُ خَيْرًا</div>
+  <p class="gold" style="font-size:24px">ขอบคุณครับ / ค่ะ</p>
+  <p class="source" style="margin-top:20px">อ้างอิง: อัลกุรอาน ซูเราะฮ์ลุกมาน 31:12–19<br>คำแปลภาษาไทย: Quran.com (King Fahad Quran Complex)</p>
+ </div>
+</section>
+</main>
+
+<div class="hint">← → / Space เปลี่ยนสไลด์ · F เต็มจอ</div>
+<div class="controls">
+ <button id="prev" aria-label="สไลด์ก่อนหน้า">‹</button>
+ <button id="fs" aria-label="เต็มจอ" style="font-size:16px">⛶</button>
+ <button id="next" aria-label="สไลด์ถัดไป">›</button>
+</div>
+<div class="footer"><span id="cnt">01 / 11</span><div class="dots" id="dots"></div><span>LUQMAN 31:12–19</span></div>
+
+<script>
+const ROS='<g fill="none" stroke="#d8b66a"><g class="sb" opacity=".55"><rect x="-62" y="-62" width="124" height="124"/><rect x="-62" y="-62" width="124" height="124" transform="rotate(45)"/></g><circle r="94" opacity=".5"/><circle r="90" stroke-dasharray="2 5" opacity=".6"/><g class="sa" stroke-width="1.4" fill="#d8b66a14"><rect x="-48" y="-48" width="96" height="96"/><rect x="-48" y="-48" width="96" height="96" transform="rotate(45)"/><rect x="-48" y="-48" width="96" height="96" transform="rotate(22.5)" opacity=".5"/><rect x="-48" y="-48" width="96" height="96" transform="rotate(67.5)" opacity=".5"/></g><circle r="27" fill="#06231d" stroke-width="1.5"/></g><text text-anchor="middle" dominant-baseline="central" font-family="Amiri,serif" font-size="40" fill="#f2d99b">۞</text>';
+document.querySelectorAll('.rosette').forEach(e=>e.innerHTML=ROS);
+const S=[...document.querySelectorAll('.slide')],cnt=document.getElementById('cnt'),dots=document.getElementById('dots');
+let c=0;
+S.forEach((s,i)=>{s.querySelectorAll('.card,.point').forEach((e,j)=>e.style.setProperty('--i',j));
+ const b=document.createElement('button');b.setAttribute('aria-label','สไลด์ '+(i+1));b.onclick=()=>show(i);dots.append(b)});
+function show(n){
+ n=Math.max(0,Math.min(S.length-1,n));
+ document.documentElement.style.setProperty('--dx',n<c?'-40px':'40px');
+ c=n;if(c===S.length-1)setTimeout(()=>burst(innerWidth/2,innerHeight*.3),500);
+ S.forEach((s,i)=>s.classList.toggle('active',i===c));
+ [...dots.children].forEach((d,i)=>d.classList.toggle('on',i===c));
+ cnt.textContent=String(c+1).padStart(2,'0')+' / '+S.length;
+}
+prev.onclick=()=>show(c-1);next.onclick=()=>show(c+1);
+const fsb=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();
+document.getElementById('fs').onclick=fsb;
+document.addEventListener('keydown',e=>{
+ if(e.target.closest('button')&&[' ','Enter'].includes(e.key))return;
+ if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();show(c+1)}
+ if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(c-1)}
+ if(e.key==='Home')show(0);if(e.key==='End')show(S.length-1);
+ if(e.key==='f'||e.key==='F')fsb();
+});
+document.addEventListener('click',e=>{
+ const v=e.target.closest('.vb');
+ if(v){const o=v.closest('.card').classList.toggle('open');v.setAttribute('aria-expanded',o);v.textContent=o?'ซ่อนอายะฮ์':'ดูอายะฮ์'}
+ const p=e.target.closest('.pledge');
+ if(p){p.classList.toggle('done');p.textContent=p.classList.contains('done')?'✓ ฉันจะทำ':'ฉันจะทำ';
+  document.getElementById('ok').classList.toggle('on',document.querySelectorAll('.pledge.done').length===4)}
+ const r=e.target.closest('#rev');
+ if(r){const o=document.getElementById('chips').classList.toggle('show');r.setAttribute('aria-expanded',o);r.textContent=o?'ซ่อนเฉลย':'ดูเฉลย'}
+});
+let x0=0;
+document.addEventListener('touchstart',e=>x0=e.changedTouches[0].screenX,{passive:true});
+document.addEventListener('touchend',e=>{const d=e.changedTouches[0].screenX-x0;if(Math.abs(d)>55)show(c+(d<0?1:-1))},{passive:true});
+document.querySelectorAll('.ar-wrap .arabic,.arabic.big').forEach(el=>{el.innerHTML=el.textContent.trim().split(/\s+/).map((w,i)=>`<span style="--w:${i}">${w}</span>`).join(' ')});
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=document.getElementById('fx'),X=cv.getContext('2d');
+let W,H,P=[],RG=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs();addEventListener('resize',rs);
+const amb=Array.from({length:26},()=>({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*2.2,v:.08+Math.random()*.2,t:Math.random()*6}));
+function dia(x,y,r){X.beginPath();X.moveTo(x,y-r*2);X.lineTo(x+r,y);X.lineTo(x,y+r*2);X.lineTo(x-r,y);X.closePath();X.fill()}
+function burst(x,y){if(RM)return;for(let i=0;i<48;i++){const a=Math.random()*6.28,v=2+Math.random()*5;P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-2,r:2+Math.random()*3.5,l:1})}}
+function loop(){X.clearRect(0,0,W,H);X.fillStyle='#f2d99b';
+ amb.forEach(a=>{a.y-=a.v;a.t+=.03;if(a.y<-10){a.y=H+10;a.x=Math.random()*W}X.globalAlpha=.12+.22*Math.abs(Math.sin(a.t));dia(a.x,a.y,a.r)});
+ RG=RG.filter(g=>g.a>0);RG.forEach(g=>{g.r+=g.v;g.a-=.006;X.globalAlpha=Math.max(g.a,0);X.strokeStyle='#f2d99b';X.lineWidth=1.5;X.beginPath();X.arc(g.x,g.y,g.r,0,6.283);X.stroke()});
+ P=P.filter(p=>p.l>0);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.12;p.vx*=.99;p.l-=.014;X.globalAlpha=Math.max(p.l,0);dia(p.x,p.y,p.r)});
+ requestAnimationFrame(loop)}
+if(!RM)loop();
+document.addEventListener('click',e=>{
+ const b=e.target.closest('.pledge,#rev,.rosette');if(!b)return;
+ if(b.matches('.pledge')&&!(b.classList.contains('done')&&document.querySelectorAll('.pledge.done').length===4))return;
+ if(b.matches('#rev')&&b.getAttribute('aria-expanded')!=='true')return;
+ const r=b.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2)});
+document.addEventListener('mousemove',e=>{
+ const cd=e.target.closest&&e.target.closest('.card');
+ if(cd&&!RM){const r=cd.getBoundingClientRect(),u=(e.clientX-r.left)/r.width,v=(e.clientY-r.top)/r.height;
+  cd.style.setProperty('--mx',u*r.width+'px');cd.style.setProperty('--my',v*r.height+'px');
+  cd.style.transform=`perspective(900px) rotateY(${(u-.5)*5}deg) rotateX(${-(v-.5)*5}deg)`}
+ document.querySelectorAll('.rosette').forEach(o=>o.style.transform=RM?'':`translate(${(e.clientX/innerWidth-.5)*16}px,${(e.clientY/innerHeight-.5)*12}px)`)});
+document.addEventListener('mouseout',e=>{const cd=e.target.closest&&e.target.closest('.card');if(cd)cd.style.transform=''});
+
+function ripple(x,y){if(RM)return;for(let i=0;i<4;i++)setTimeout(()=>RG.push({x,y,r:8,v:3.4,a:.8}),i*350)}
+document.getElementById('seed').onclick=function(){
+ const q=this.getBoundingClientRect(),x=q.left+q.width/2,y=q.top+q.height/2;
+ ripple(x,y);burst(x,y);document.getElementById('seedchips').classList.add('show');
+ document.getElementById('seedhint').textContent='แม้เล็กเท่านี้ ก็ไม่พ้นความรู้ของอัลลอฮ์'};
+const T=[['ขอบคุณอัลลอฮ์','อายะฮ์ 12'],['ไม่ตั้งภาคีต่ออัลลอฮ์','อายะฮ์ 13'],['กตัญญูต่อพ่อแม่','อายะฮ์ 14–15'],['ตระหนักว่าอัลลอฮ์ทรงรอบรู้','อายะฮ์ 16'],['ดำรงละหมาด','อายะฮ์ 17'],['ส่งเสริมความดีและห้ามปรามความชั่ว','อายะฮ์ 17'],['อดทนต่ออุปสรรค','อายะฮ์ 17'],['อ่อนน้อมและมีมารยาทที่ดี','อายะฮ์ 18–19']];
+const WS=document.getElementById('wsvg'),R8=128;
+let h='<g fill="#d8b66a0d" stroke="#d8b66a" stroke-opacity=".6"><rect x="-90.5" y="-90.5" width="181" height="181"/><rect x="-90.5" y="-90.5" width="181" height="181" transform="rotate(45)"/><circle r="128" stroke-dasharray="2 5" fill="none"/></g><g id="spoke" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)"><line y2="-128" stroke="#f2d99b" stroke-width="2"/><circle cy="-128" r="26" fill="#f2d99b" opacity=".18"/></g><text text-anchor="middle" dominant-baseline="central" font-family="Amiri,serif" font-size="56" fill="#f2d99b">۞</text>';
+T.forEach((t,k)=>{const a=k*Math.PI/4;h+=`<g class="wn" data-k="${k}" tabindex="0" role="button" aria-label="ข้อ ${k+1} ${t[0]}" transform="translate(${(R8*Math.sin(a)).toFixed(1)} ${(-R8*Math.cos(a)).toFixed(1)})"><circle r="17"/><text text-anchor="middle" dominant-baseline="central">${k+1}</text></g>`});
+WS.innerHTML=h;
+let wk=0,ang=0;
+function setW(k,first){
+ let d=((k-wk)%8+8)%8;if(d>4)d-=8;ang+=d*45;wk=k;
+ WS.querySelector('#spoke').style.transform=`rotate(${ang}deg)`;
+ WS.querySelectorAll('.wn').forEach((n,i)=>n.classList.toggle('on',i===k));
+ document.getElementById('wr').textContent=T[k][1];
+ document.getElementById('wt').textContent=(k+1)+'. '+T[k][0];
+ document.getElementById('wp').textContent='ข้อที่ '+(k+1)+' จาก 8 · แตะดาวดวงอื่นเพื่อดูข้อต่อไป';
+ const w=document.getElementById('wd');w.classList.remove('flip');void w.offsetWidth;w.classList.add('flip')}
+WS.querySelectorAll('.wn').forEach(n=>{const k=+n.dataset.k;n.onclick=()=>setW(k);
+ n.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();setW(k)}}});
+setW(0);
+show(0);
+</script>
+</body>
+</html>
